@@ -1,0 +1,5 @@
+method,iterations,f evals,grad evals,Hessian evals,time (ms),ms / iteration,final f − f*,train acc,test acc,converged
+SD (armijo),6355,12711,6356,0,1672,0.26,4.3465347987492464e-10,0.9635,0.9385,True
+CG-PR (secant),49,148,289,0,43,0.89,4.994266111779666e-11,0.9635,0.9385,True
+BFGS (armijo),222,445,223,0,95,0.43,4.007530418626004e-11,0.9635,0.9385,True
+Newton (golden),4,182,5,4,18,4.57,4.6324055702484657e-14,0.9635,0.9385,True

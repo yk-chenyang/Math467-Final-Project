@@ -1,0 +1,9 @@
+α / (2/λmax),α,iterations,outcome
+0.1,0.020000000000000004,300,not yet
+0.3,0.06,291,converged
+0.9090909090909091,0.18181818181818182,111,converged
+0.95,0.19,210,converged
+0.995,0.199,300,not yet
+1.02,0.20400000000000001,300,diverged
+optimal α*: worst per-step error ratio,0.18181818181818182,157,0.8184 measured vs 0.8182 theory
+largest α on grid that converged (×2/λmax),0.19866666666666669,-,0.993 (theory: just below 1)

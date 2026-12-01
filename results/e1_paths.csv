@@ -1,0 +1,9 @@
+problem,method,iterations,f evals,error ‖x − x*‖,max abs cos(consecutive steps)
+"2-D quadratic, kappa=10",SD (exact),101,102,7.096509135246937e-09,1.069869478368175e-15
+"2-D quadratic, kappa=10",CG-PR (exact),2,3,4.440892098500626e-16,0.6332377902572625
+"2-D quadratic, kappa=10",BFGS (exact),2,3,1.7763568394002505e-15,0.6332377902572622
+"2-D quadratic, kappa=10",Newton (pure),1,2,1.1102230246251565e-15,nan
+"Rosenbrock, x0=(-1.2,1)",SD (golden),12060,555355,1.8750662535671214e-05,9.219244843305771e-05
+"Rosenbrock, x0=(-1.2,1)",CG-PR (golden),34,1685,1.5411343060668478e-11,0.3441460819540082
+"Rosenbrock, x0=(-1.2,1)",BFGS (golden),13,592,2.5181272355520453e-08,0.9993298218974752
+"Rosenbrock, x0=(-1.2,1)",Newton (pure),5,6,9.624794502718779e-06,0.9201366335497957
